@@ -27,7 +27,11 @@
 
 </p>
 
+
 -->
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=SamXop123&theme=2)](https://git-wrapped.com/profiles/SamXop123?theme=2)
+
 <div align="center">
 
 ![samdev-pulse](https://samdev-pulse.vercel.app/api/profile?username=SamXop123&theme=webdev&leetcode=Dot_NotSam&align=center)
